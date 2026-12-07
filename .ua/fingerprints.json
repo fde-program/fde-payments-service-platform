@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "gitCommitHash": "c9001b21c626784a6aa1cf59a7e4da395ece1dac",
+  "gitCommitHash": "25a0f0aa321bc7675061c94ca74d2cf693646369",
   "generatedAt": "2026-10-31T16:56:49.463Z",
   "files": {
     ".env.example": {
@@ -1339,16 +1339,6 @@
       "imports": [],
       "exports": [],
       "totalLines": 21,
-      "hasStructuralAnalysis": false
-    },
-    "docs/curriculum-map.md": {
-      "filePath": "docs/curriculum-map.md",
-      "contentHash": "dafe32ae095e6ac3336561a2d9b2af16e6f99e1c9aca11a61e569c0983dd1d0e",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 27,
       "hasStructuralAnalysis": false
     },
     "docs/design-direction.md": {

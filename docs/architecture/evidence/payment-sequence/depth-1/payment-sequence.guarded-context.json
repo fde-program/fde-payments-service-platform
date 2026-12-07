@@ -1,7 +1,7 @@
 {
   "artifact": {
     "bytes": 851517,
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+    "path": "docs/architecture/payment-sequence.html",
     "sha256": "91b636df1a552b3844832b4a435d44e8537aa9b4dc55b35015174a092fe1c498"
   },
   "browserCheckReceipt": "docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.browser-check.json",

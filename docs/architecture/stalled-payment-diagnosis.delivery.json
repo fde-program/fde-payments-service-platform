@@ -4,8 +4,8 @@
   "status": "current",
   "command": "deliver",
   "type": "workflow",
-  "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
-  "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+  "input": "docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
+  "output": "docs/architecture/stalled-payment-diagnosis.html",
   "specification": {
     "sha256": "82319ed7e4e76d7b9fcc119aaec5bd008aac3c16eb19da5e9278e7187cb03b0d",
     "bytes": 6926

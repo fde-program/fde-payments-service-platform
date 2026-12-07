@@ -6,12 +6,12 @@
   "type": "lifecycle",
   "quality": "showcase",
   "specification": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-lifecycle.lifecycle.json",
+    "path": "docs/architecture/sources/payment-lifecycle.lifecycle.json",
     "sha256": "ff96005be8fd5ee48a12a9b192ced8575cd30309f14a984fdbe2344a045d0dae",
     "bytes": 5936
   },
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+    "path": "docs/architecture/payment-lifecycle.html",
     "sha256": "3a0a21584a15c94cdde7df49b6c393d6461d31d6f6b1b3a313f76faf7ae33471",
     "bytes": 845758
   },
@@ -28,9 +28,9 @@
     "truncated": false
   },
   "evidence": {
-    "receipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-lifecycle/payment-lifecycle.finalize.json",
-    "summaryReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-lifecycle/payment-lifecycle.finalize-summary.json",
-    "browserCheckReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-lifecycle/payment-lifecycle.browser-check.json"
+    "receipt": "docs/architecture/evidence/payment-lifecycle/payment-lifecycle.finalize.json",
+    "summaryReceipt": "docs/architecture/evidence/payment-lifecycle/payment-lifecycle.finalize-summary.json",
+    "browserCheckReceipt": "docs/architecture/evidence/payment-lifecycle/payment-lifecycle.browser-check.json"
   },
   "update": {
     "status": "current",

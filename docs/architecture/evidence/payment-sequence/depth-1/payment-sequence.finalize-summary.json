@@ -6,12 +6,12 @@
   "type": "sequence",
   "quality": "showcase",
   "specification": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-sequence.sequence.json",
+    "path": "docs/architecture/sources/payment-sequence.sequence.json",
     "sha256": "0ba69cd8af7dae9dc55c80d9103001c9759f1750afaee5dd1e35056317e9f0f9",
     "bytes": 7632
   },
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+    "path": "docs/architecture/payment-sequence.html",
     "sha256": "91b636df1a552b3844832b4a435d44e8537aa9b4dc55b35015174a092fe1c498",
     "bytes": 851517
   },
@@ -28,9 +28,9 @@
     "truncated": false
   },
   "evidence": {
-    "receipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.finalize.json",
-    "summaryReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.finalize-summary.json",
-    "browserCheckReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.browser-check.json"
+    "receipt": "docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.finalize.json",
+    "summaryReceipt": "docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.finalize-summary.json",
+    "browserCheckReceipt": "docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.browser-check.json"
   },
   "update": {
     "status": "current",

@@ -23,7 +23,7 @@
     ],
     "description": "A synthetic local payment operations platform with independently runnable payment, ledger, reconciliation, and SQLite-backed event-fixture processes for brownfield modernization practice.",
     "analyzedAt": "2026-10-31T16:56:43.555518Z",
-    "gitCommitHash": "c9001b21c626784a6aa1cf59a7e4da395ece1dac"
+    "gitCommitHash": "25a0f0aa321bc7675061c94ca74d2cf693646369"
   },
   "nodes": [
     {
@@ -2944,21 +2944,6 @@
         "security"
       ],
       "complexity": "moderate"
-    },
-    {
-      "id": "document:docs/curriculum-map.md",
-      "type": "document",
-      "name": "curriculum-map.md",
-      "filePath": "docs/curriculum-map.md",
-      "summary": "Maps Weeks 6-10 to the implemented local baseline, future change requests, and evidence that teams must produce for eventing, infrastructure, observability, hardening, and handoff work.",
-      "tags": [
-        "documentation",
-        "curriculum",
-        "change-management",
-        "assessment",
-        "roadmap"
-      ],
-      "complexity": "simple"
     },
     {
       "id": "document:docs/design-direction.md",
@@ -7777,13 +7762,6 @@
     },
     {
       "source": "document:docs/FIRST_DAYS.md",
-      "target": "document:docs/curriculum-map.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/FIRST_DAYS.md",
       "target": "document:docs/insurance-handoff.md",
       "type": "documents",
       "direction": "forward",
@@ -7800,13 +7778,6 @@
       "source": "document:docs/browser-qa.md",
       "target": "document:docs/design-direction.md",
       "type": "related",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/curriculum-map.md",
-      "target": "document:docs/insurance-handoff.md",
-      "type": "documents",
       "direction": "forward",
       "weight": 0.5
     },
@@ -7828,13 +7799,6 @@
       "source": "document:docs/service-catalog.md",
       "target": "document:docs/failure-model.md",
       "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:docs/source-alignment.md",
-      "target": "document:docs/curriculum-map.md",
-      "type": "related",
       "direction": "forward",
       "weight": 0.5
     },
@@ -9168,7 +9132,6 @@
         "document:README.md",
         "document:docs/FIRST_DAYS.md",
         "document:docs/browser-qa.md",
-        "document:docs/curriculum-map.md",
         "document:docs/design-direction.md",
         "document:docs/failure-model.md",
         "document:docs/freshness.md",
@@ -9338,7 +9301,6 @@
       "description": "Finish with the newcomer path and team handoff model: FIRST_DAYS leads from running the platform to a bounded first change, while the curriculum map and ownership guide define progressive evidence and cross-service completion responsibilities. The workbench's change briefs expose those exercises in context, and CR-010 frames a reversible, reproducible operational handoff rather than an assumed production deployment.",
       "nodeIds": [
         "document:docs/FIRST_DAYS.md",
-        "document:docs/curriculum-map.md",
         "document:docs/ownership-and-handoff.md",
         "file:apps/web/src/components/ChangeBriefs.tsx",
         "document:docs/change-requests/CR-010-handoff.md"

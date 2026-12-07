@@ -4,8 +4,8 @@
   "status": "current",
   "command": "deliver",
   "type": "erd",
-  "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/local-data-model.erd.json",
-  "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+  "input": "docs/architecture/sources/local-data-model.erd.json",
+  "output": "docs/architecture/local-data-model.html",
   "specification": {
     "sha256": "9044af85e1ba8e270592c70e1f5d91508b9f03150a93e0d7b39004ab8666e39d",
     "bytes": 11707

@@ -8,7 +8,7 @@
   "provenance": "current",
   "deliveryReceiptId": "64f76e5b-81be-4a3d-bf70-82f70621330b",
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+    "path": "docs/architecture/payment-sequence.html",
     "sha256": "91b636df1a552b3844832b4a435d44e8537aa9b4dc55b35015174a092fe1c498",
     "bytes": 851517
   },
@@ -18,7 +18,7 @@
   },
   "chrome": {
     "status": "available",
-    "executable": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/final-depth-qa/archify-chrome-guard.sh"
+    "executable": ".tmp/final-depth-qa/archify-chrome-guard.sh"
   },
   "diagnostics": [],
   "containment": {
@@ -715,7 +715,7 @@
     "contactSheet": null
   },
   "sidecars": {
-    "directory": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1",
+    "directory": "docs/architecture/evidence/payment-sequence/depth-1",
     "receipt": "payment-sequence.browser-check.json",
     "files": []
   }

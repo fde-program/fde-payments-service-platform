@@ -8,7 +8,7 @@
   "provenance": "current",
   "deliveryReceiptId": "733956b7-059e-43dc-9e30-151fab8ad27b",
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+    "path": "docs/architecture/stalled-payment-diagnosis.html",
     "sha256": "ded67fedd4460df582210813cdb721703d43582c34726944f337fa0bd5df758e",
     "bytes": 850055
   },
@@ -18,7 +18,7 @@
   },
   "chrome": {
     "status": "available",
-    "executable": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/final-depth-qa/archify-chrome-guard.sh"
+    "executable": ".tmp/final-depth-qa/archify-chrome-guard.sh"
   },
   "diagnostics": [],
   "containment": {
@@ -1303,7 +1303,7 @@
     "contactSheet": null
   },
   "sidecars": {
-    "directory": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/stalled-payment-diagnosis/depth-1",
+    "directory": "docs/architecture/evidence/stalled-payment-diagnosis/depth-1",
     "receipt": "stalled-payment-diagnosis.browser-check.json",
     "files": []
   }

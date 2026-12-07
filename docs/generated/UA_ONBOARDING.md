@@ -1,6 +1,6 @@
 # Morrowfield Payment Control onboarding guide
 
-> Generated from `.ua/knowledge-graph.json`, source-bound to commit `c9001b21c626784a6aa1cf59a7e4da395ece1dac`. The graph covers **134 analyzed files, 295 nodes, 595 relationships, 10 architecture layers, and 12 tour steps**.
+> Generated from `.ua/knowledge-graph.json`, source-bound to commit `25a0f0aa321bc7675061c94ca74d2cf693646369`. The graph covers **134 analyzed files, 295 nodes, 595 relationships, 10 architecture layers, and 12 tour steps**.
 >
 > Freshness at generation: the graph matched the clean implementation commit; later differences are generated graph and onboarding outputs only.
 
@@ -215,7 +215,7 @@ Read CR-006 through CR-009 and `infra/README.md`. Distinguish the implemented lo
 
 ### 12. Learner Handoff
 
-Finish with `docs/FIRST_DAYS.md`, `docs/curriculum-map.md`, `docs/ownership-and-handoff.md`, `ChangeBriefs.tsx`, and CR-010. Then read `docs/insurance-handoff.md` and ADR-0006 to understand the difference between validated evidence bytes, local pattern applicability, and untested runtime compatibility.
+Finish with `docs/FIRST_DAYS.md`, `docs/ownership-and-handoff.md`, `ChangeBriefs.tsx`, and CR-010. Then read `docs/insurance-handoff.md` and ADR-0006 to understand the difference between validated evidence bytes, local pattern applicability, and untested runtime compatibility.
 
 ## File Map
 
@@ -375,7 +375,6 @@ The following map covers all 134 file-level nodes in the graph. Complexity label
 | `README.md` | moderate | Main setup, journey, roles, architecture, verification, and limitations. |
 | `docs/FIRST_DAYS.md` | moderate | Run, trace, inspect, fail, test, and make a bounded first change. |
 | `docs/browser-qa.md` | moderate | Bounded browser, responsive, accessibility, isolation, and recovery evidence. |
-| `docs/curriculum-map.md` | simple | Weeks 6–10 baseline, future requests, and required evidence. |
 | `docs/design-direction.md` | simple | Trust-first operations-interface direction. |
 | `docs/failure-model.md` | moderate | Idempotency, outboxes, delivery, dedupe, replay, dead letter, and legacy rules. |
 | `docs/freshness.md` | simple | Commit binding and graph/onboarding drift policy. |

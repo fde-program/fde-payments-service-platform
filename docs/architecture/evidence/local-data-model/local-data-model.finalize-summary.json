@@ -6,12 +6,12 @@
   "type": "erd",
   "quality": "standard",
   "specification": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/local-data-model.erd.json",
+    "path": "docs/architecture/sources/local-data-model.erd.json",
     "sha256": "14dd8d19241cfb7ac6ef1fde1313f55d3af66b6534db99b85a3440b77f533e5d",
     "bytes": 10795
   },
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+    "path": "docs/architecture/local-data-model.html",
     "sha256": "8303be650dc47ace50cff8713ba95806a2548848f0eb8e37b2588ce89d27742d",
     "bytes": 890285
   },
@@ -28,9 +28,9 @@
     "truncated": false
   },
   "evidence": {
-    "receipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model/local-data-model.finalize.json",
-    "summaryReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model/local-data-model.finalize-summary.json",
-    "browserCheckReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model/local-data-model.browser-check.json"
+    "receipt": "docs/architecture/evidence/local-data-model/local-data-model.finalize.json",
+    "summaryReceipt": "docs/architecture/evidence/local-data-model/local-data-model.finalize-summary.json",
+    "browserCheckReceipt": "docs/architecture/evidence/local-data-model/local-data-model.browser-check.json"
   },
   "update": {
     "status": "current",

@@ -7,12 +7,12 @@
   "quality": "showcase",
   "startedAt": "2026-10-30T04:58:44.616Z",
   "specification": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-lifecycle.lifecycle.json",
+    "path": "docs/architecture/sources/payment-lifecycle.lifecycle.json",
     "sha256": "ff96005be8fd5ee48a12a9b192ced8575cd30309f14a984fdbe2344a045d0dae",
     "bytes": 5936
   },
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+    "path": "docs/architecture/payment-lifecycle.html",
     "sha256": "3a0a21584a15c94cdde7df49b6c393d6461d31d6f6b1b3a313f76faf7ae33471",
     "bytes": 845758
   },
@@ -24,15 +24,15 @@
       "execution": "embedded-in-deliver",
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "lifecycle",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-lifecycle.lifecycle.json",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+        "docs/architecture/sources/payment-lifecycle.lifecycle.json",
+        "docs/architecture/payment-lifecycle.html",
         "--quality",
         "showcase",
         "--repo-root",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/archify-evidence-repo",
+        ".tmp/archify-evidence-repo",
         "--json"
       ],
       "receipt": {
@@ -59,15 +59,15 @@
       "durationMs": 264,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "lifecycle",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-lifecycle.lifecycle.json",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+        "docs/architecture/sources/payment-lifecycle.lifecycle.json",
+        "docs/architecture/payment-lifecycle.html",
         "--quality",
         "showcase",
         "--repo-root",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/archify-evidence-repo",
+        ".tmp/archify-evidence-repo",
         "--json"
       ],
       "receipt": {
@@ -76,8 +76,8 @@
         "ok": true,
         "command": "deliver",
         "type": "lifecycle",
-        "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-lifecycle.lifecycle.json",
-        "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+        "input": "docs/architecture/sources/payment-lifecycle.lifecycle.json",
+        "output": "docs/architecture/payment-lifecycle.html",
         "specification": {
           "sha256": "ff96005be8fd5ee48a12a9b192ced8575cd30309f14a984fdbe2344a045d0dae",
           "bytes": 5936
@@ -120,14 +120,14 @@
       "durationMs": 117,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "check",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+        "docs/architecture/payment-lifecycle.html",
         "--require-provenance"
       ],
       "receipt": {
         "ok": true,
-        "file": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+        "file": "docs/architecture/payment-lifecycle.html",
         "artifact": {
           "sha256": "3a0a21584a15c94cdde7df49b6c393d6461d31d6f6b1b3a313f76faf7ae33471",
           "bytes": 845758
@@ -279,13 +279,13 @@
       "durationMs": 1325,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "browser-check",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+        "docs/architecture/payment-lifecycle.html",
         "--json",
         "--require-provenance",
         "--out-dir",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-lifecycle"
+        "docs/architecture/evidence/payment-lifecycle"
       ],
       "execution": "in-process",
       "receipt": {
@@ -298,7 +298,7 @@
         "provenance": "current",
         "deliveryReceiptId": "9348677b-9b89-4683-8ca7-4f8950fb53f6",
         "artifact": {
-          "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+          "path": "docs/architecture/payment-lifecycle.html",
           "sha256": "3a0a21584a15c94cdde7df49b6c393d6461d31d6f6b1b3a313f76faf7ae33471",
           "bytes": 845758
         },
@@ -981,7 +981,7 @@
           "contactSheet": null
         },
         "sidecars": {
-          "directory": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-lifecycle",
+          "directory": "docs/architecture/evidence/payment-lifecycle",
           "receipt": "payment-lifecycle.browser-check.json",
           "files": []
         }
@@ -994,9 +994,9 @@
   },
   "diagnostics": [],
   "evidence": {
-    "receipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-lifecycle/payment-lifecycle.finalize.json",
-    "summaryReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-lifecycle/payment-lifecycle.finalize-summary.json",
-    "browserCheckReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-lifecycle/payment-lifecycle.browser-check.json"
+    "receipt": "docs/architecture/evidence/payment-lifecycle/payment-lifecycle.finalize.json",
+    "summaryReceipt": "docs/architecture/evidence/payment-lifecycle/payment-lifecycle.finalize-summary.json",
+    "browserCheckReceipt": "docs/architecture/evidence/payment-lifecycle/payment-lifecycle.browser-check.json"
   },
   "visualReview": "not-requested",
   "finishedAt": "2026-10-30T04:58:46.478Z",

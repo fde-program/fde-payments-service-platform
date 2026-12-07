@@ -6,12 +6,12 @@
   "type": "architecture",
   "quality": "showcase",
   "specification": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/system-overview.architecture.json",
+    "path": "docs/architecture/sources/system-overview.architecture.json",
     "sha256": "f5a17b668f2815cf3c36ee35f910ffff019daa57e2b42289f92b65ddddb92cbb",
     "bytes": 6620
   },
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/system-overview.html",
+    "path": "docs/architecture/system-overview.html",
     "sha256": "ab45a39fac60025ed85cb6078566ef08003464b1bf5b3726f9d4dd50509491d7",
     "bytes": 850122
   },
@@ -28,9 +28,9 @@
     "truncated": false
   },
   "evidence": {
-    "receipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/system-overview/system-overview.finalize.json",
-    "summaryReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/system-overview/system-overview.finalize-summary.json",
-    "browserCheckReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/system-overview/system-overview.browser-check.json"
+    "receipt": "docs/architecture/evidence/system-overview/system-overview.finalize.json",
+    "summaryReceipt": "docs/architecture/evidence/system-overview/system-overview.finalize-summary.json",
+    "browserCheckReceipt": "docs/architecture/evidence/system-overview/system-overview.browser-check.json"
   },
   "update": {
     "status": "current",

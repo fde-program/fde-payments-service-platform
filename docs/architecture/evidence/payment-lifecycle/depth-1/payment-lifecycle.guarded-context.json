@@ -1,7 +1,7 @@
 {
   "artifact": {
     "bytes": 848426,
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+    "path": "docs/architecture/payment-lifecycle.html",
     "sha256": "ff6d7e2df5dc3962b0be121f06f7e94b65fa5ac4a28c07eaf9aaafb41f08708e"
   },
   "browserCheckReceipt": "docs/architecture/evidence/payment-lifecycle/depth-1/payment-lifecycle.browser-check.json",
