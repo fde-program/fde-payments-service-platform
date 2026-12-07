@@ -370,8 +370,6 @@ The following map covers all 136 file-level nodes in the graph. Complexity label
 
 | File | Complexity | Purpose |
 | --- | --- | --- |
-| `AGENTS.md` | simple | Canonical repository guidance and truth-preserving architecture constraints. |
-| `CLAUDE.md` | simple | Redirects compatible tooling to `AGENTS.md`. |
 | `DESIGN.md` | moderate | Custody-docket tokens, layout, accessibility, and component rules. |
 | `PRODUCT.md` | moderate | Users, purpose, capabilities, constraints, curriculum, and accessibility. |
 | `README.md` | moderate | Main setup, journey, roles, architecture, verification, and limitations. |
