@@ -1,6 +1,6 @@
 # Morrowfield Payment Control onboarding guide
 
-> Generated from `.ua/knowledge-graph.json`, source-bound to commit `29331787c971d74354f5eee9e8b685df480b63ad`. The graph covers **136 analyzed files, 297 nodes, 598 relationships, 10 architecture layers, and 12 tour steps**.
+> Generated from `.ua/knowledge-graph.json`, source-bound to commit `3a96b8150171f2b3caba440d2de6af259d103591`. The graph covers **134 analyzed files, 295 nodes, 595 relationships, 10 architecture layers, and 12 tour steps**.
 >
 > Freshness at generation: the graph matched the clean implementation commit; later differences are generated graph and onboarding outputs only.
 
@@ -219,7 +219,7 @@ Finish with `docs/FIRST_DAYS.md`, `docs/curriculum-map.md`, `docs/ownership-and-
 
 ## File Map
 
-The following map covers all 136 file-level nodes in the graph. Complexity labels are graph classifications, not defect ratings.
+The following map covers all 134 file-level nodes in the graph. Complexity labels are graph classifications, not defect ratings.
 
 ### Web Workbench
 
@@ -415,7 +415,7 @@ The following map covers all 136 file-level nodes in the graph. Complexity label
 - `local-data-model.html`
 - `stalled-payment-diagnosis.html`
 
-For each view, the manifest also records source, delivery, finalize, guarded-context, and browser-check provenance paths. The generated HTML and receipt contents are intentionally not among the 136 graph-analyzed files.
+For each view, the manifest also records source, delivery, finalize, guarded-context, and browser-check provenance paths. The generated HTML and receipt contents are intentionally not among the 134 graph-analyzed files.
 
 ## Complexity Hotspots
 

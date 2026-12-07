@@ -23,7 +23,7 @@
     ],
     "description": "A synthetic local payment operations platform with independently runnable payment, ledger, reconciliation, and SQLite-backed event-fixture processes for brownfield modernization practice.",
     "analyzedAt": "2026-10-31T16:56:43.555518Z",
-    "gitCommitHash": "29331787c971d74354f5eee9e8b685df480b63ad"
+    "gitCommitHash": "3a96b8150171f2b3caba440d2de6af259d103591"
   },
   "nodes": [
     {
@@ -2673,34 +2673,6 @@
         "local-development",
         "runtime-settings",
         "ports"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:AGENTS.md",
-      "type": "document",
-      "name": "AGENTS.md",
-      "filePath": "AGENTS.md",
-      "summary": "Provides durable agent guidance for building, testing, and maintaining the synthetic payment platform while preserving accurate descriptions of its four loopback services, SQLite stores, and local evidence boundaries.",
-      "tags": [
-        "documentation",
-        "agent-guidance",
-        "development",
-        "architecture"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:CLAUDE.md",
-      "type": "document",
-      "name": "CLAUDE.md",
-      "filePath": "CLAUDE.md",
-      "summary": "Redirects Claude-compatible tooling to the canonical project instructions in AGENTS.md so agent guidance remains centralized.",
-      "tags": [
-        "documentation",
-        "agent-guidance",
-        "redirect",
-        "configuration"
       ],
       "complexity": "simple"
     },
@@ -7685,27 +7657,6 @@
       "weight": 0.6
     },
     {
-      "source": "document:AGENTS.md",
-      "target": "pipeline:Makefile",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:AGENTS.md",
-      "target": "document:README.md",
-      "type": "related",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
-      "source": "document:CLAUDE.md",
-      "target": "document:AGENTS.md",
-      "type": "documents",
-      "direction": "forward",
-      "weight": 0.5
-    },
-    {
       "source": "document:DESIGN.md",
       "target": "document:PRODUCT.md",
       "type": "related",
@@ -9070,7 +9021,7 @@
     {
       "id": "layer:api",
       "name": "API and Client Boundaries",
-      "description": "FastAPI process entry points, authorization and tracing middleware, and the legacy terminal client that expose or consume the platform\u2019s versioned HTTP boundaries.",
+      "description": "FastAPI process entry points, authorization and tracing middleware, and the legacy terminal client that expose or consume the platform’s versioned HTTP boundaries.",
       "nodeIds": [
         "file:src/payments_platform/api.py",
         "file:src/payments_platform/bus/app.py",
@@ -9212,8 +9163,6 @@
       "name": "Architecture and Product Documentation",
       "description": "Product guidance, onboarding, architecture views and decisions, failure models, runbooks, QA evidence, and future change requests for the synthetic platform.",
       "nodeIds": [
-        "document:AGENTS.md",
-        "document:CLAUDE.md",
         "document:DESIGN.md",
         "document:PRODUCT.md",
         "document:README.md",
