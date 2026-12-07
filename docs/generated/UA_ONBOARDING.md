@@ -1,6 +1,6 @@
 # Morrowfield Payment Control onboarding guide
 
-> Generated from `.ua/knowledge-graph.json`, source-bound to commit `3a96b8150171f2b3caba440d2de6af259d103591`. The graph covers **134 analyzed files, 295 nodes, 595 relationships, 10 architecture layers, and 12 tour steps**.
+> Generated from `.ua/knowledge-graph.json`, source-bound to commit `c9001b21c626784a6aa1cf59a7e4da395ece1dac`. The graph covers **134 analyzed files, 295 nodes, 595 relationships, 10 architecture layers, and 12 tour steps**.
 >
 > Freshness at generation: the graph matched the clean implementation commit; later differences are generated graph and onboarding outputs only.
 

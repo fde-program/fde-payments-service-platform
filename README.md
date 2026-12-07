@@ -19,6 +19,15 @@ Each service has its own SQLite store and transactional outbox and reaches its s
 
 The bus fixture is **not Kafka**. SQLite is **not PostgreSQL**. The local logs are **not an OpenTelemetry backend**. The shared internal token is **not service identity**. Later curriculum work must produce real evidence before making those claims.
 
+## Set up your fork
+
+A fork does not copy the starter repository's branch rules, so add them once before you start work.
+
+1. In your fork, create a `dev` branch from `main`.
+2. Open **Settings** › **Rules** › **Rulesets** › **New ruleset** › **New branch ruleset**. Name it `main`, set Enforcement to **Active**, and under target branches choose **Include default branch**.
+3. Turn on **Restrict deletions**, **Block force pushes** and **Require a pull request before merging** with 0 required approvals. Leave status checks and code-owner review off until the course adds CI. Press **Create**.
+4. Make a second ruleset the same way, named `dev`, targeting **Include by pattern** `dev`.
+
 ## First run
 
 Requirements: Python 3.11 or newer, Node.js, npm, and Make. No Docker, cloud account, model key, or authoring tool is required.
