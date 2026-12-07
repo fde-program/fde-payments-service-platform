@@ -7,12 +7,12 @@
   "quality": "showcase",
   "startedAt": "2026-10-31T16:39:38.595Z",
   "specification": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
+    "path": "docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
     "sha256": "82319ed7e4e76d7b9fcc119aaec5bd008aac3c16eb19da5e9278e7187cb03b0d",
     "bytes": 6926
   },
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+    "path": "docs/architecture/stalled-payment-diagnosis.html",
     "sha256": "ded67fedd4460df582210813cdb721703d43582c34726944f337fa0bd5df758e",
     "bytes": 850055
   },
@@ -24,15 +24,15 @@
       "execution": "embedded-in-deliver",
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "workflow",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+        "docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
+        "docs/architecture/stalled-payment-diagnosis.html",
         "--quality",
         "showcase",
         "--repo-root",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/archify-evidence-repo",
+        ".tmp/archify-evidence-repo",
         "--json"
       ],
       "receipt": {
@@ -59,15 +59,15 @@
       "durationMs": 575,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "workflow",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+        "docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
+        "docs/architecture/stalled-payment-diagnosis.html",
         "--quality",
         "showcase",
         "--repo-root",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/archify-evidence-repo",
+        ".tmp/archify-evidence-repo",
         "--json"
       ],
       "receipt": {
@@ -76,8 +76,8 @@
         "ok": true,
         "command": "deliver",
         "type": "workflow",
-        "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
-        "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+        "input": "docs/architecture/sources/stalled-payment-diagnosis.workflow.json",
+        "output": "docs/architecture/stalled-payment-diagnosis.html",
         "specification": {
           "sha256": "82319ed7e4e76d7b9fcc119aaec5bd008aac3c16eb19da5e9278e7187cb03b0d",
           "bytes": 6926
@@ -120,14 +120,14 @@
       "durationMs": 117,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "check",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+        "docs/architecture/stalled-payment-diagnosis.html",
         "--require-provenance"
       ],
       "receipt": {
         "ok": true,
-        "file": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+        "file": "docs/architecture/stalled-payment-diagnosis.html",
         "artifact": {
           "sha256": "ded67fedd4460df582210813cdb721703d43582c34726944f337fa0bd5df758e",
           "bytes": 850055
@@ -256,13 +256,13 @@
       "durationMs": 1600,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "browser-check",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+        "docs/architecture/stalled-payment-diagnosis.html",
         "--json",
         "--require-provenance",
         "--out-dir",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/stalled-payment-diagnosis/depth-1"
+        "docs/architecture/evidence/stalled-payment-diagnosis/depth-1"
       ],
       "execution": "in-process",
       "receipt": {
@@ -275,7 +275,7 @@
         "provenance": "current",
         "deliveryReceiptId": "733956b7-059e-43dc-9e30-151fab8ad27b",
         "artifact": {
-          "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/stalled-payment-diagnosis.html",
+          "path": "docs/architecture/stalled-payment-diagnosis.html",
           "sha256": "ded67fedd4460df582210813cdb721703d43582c34726944f337fa0bd5df758e",
           "bytes": 850055
         },
@@ -285,7 +285,7 @@
         },
         "chrome": {
           "status": "available",
-          "executable": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/final-depth-qa/archify-chrome-guard.sh"
+          "executable": ".tmp/final-depth-qa/archify-chrome-guard.sh"
         },
         "diagnostics": [],
         "containment": {
@@ -1570,7 +1570,7 @@
           "contactSheet": null
         },
         "sidecars": {
-          "directory": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/stalled-payment-diagnosis/depth-1",
+          "directory": "docs/architecture/evidence/stalled-payment-diagnosis/depth-1",
           "receipt": "stalled-payment-diagnosis.browser-check.json",
           "files": []
         }
@@ -1583,9 +1583,9 @@
   },
   "diagnostics": [],
   "evidence": {
-    "receipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/stalled-payment-diagnosis/depth-1/stalled-payment-diagnosis.finalize.json",
-    "summaryReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/stalled-payment-diagnosis/depth-1/stalled-payment-diagnosis.finalize-summary.json",
-    "browserCheckReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/stalled-payment-diagnosis/depth-1/stalled-payment-diagnosis.browser-check.json"
+    "receipt": "docs/architecture/evidence/stalled-payment-diagnosis/depth-1/stalled-payment-diagnosis.finalize.json",
+    "summaryReceipt": "docs/architecture/evidence/stalled-payment-diagnosis/depth-1/stalled-payment-diagnosis.finalize-summary.json",
+    "browserCheckReceipt": "docs/architecture/evidence/stalled-payment-diagnosis/depth-1/stalled-payment-diagnosis.browser-check.json"
   },
   "visualReview": "not-requested",
   "finishedAt": "2026-10-31T16:39:41.113Z",

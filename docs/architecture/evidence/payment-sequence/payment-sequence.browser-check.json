@@ -8,7 +8,7 @@
   "provenance": "current",
   "deliveryReceiptId": "b6f1e8e7-8e4b-47b9-b80c-29a94ca59667",
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+    "path": "docs/architecture/payment-sequence.html",
     "sha256": "93e89f81949c042879bb33db4a7fb2ab6447c59b8fb6a0934abfa72b500ba0de",
     "bytes": 850679
   },
@@ -715,7 +715,7 @@
     "contactSheet": null
   },
   "sidecars": {
-    "directory": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence",
+    "directory": "docs/architecture/evidence/payment-sequence",
     "receipt": "payment-sequence.browser-check.json",
     "files": []
   }

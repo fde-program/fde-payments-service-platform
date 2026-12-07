@@ -7,12 +7,12 @@
   "quality": "standard",
   "startedAt": "2026-10-30T04:58:40.863Z",
   "specification": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/local-data-model.erd.json",
+    "path": "docs/architecture/sources/local-data-model.erd.json",
     "sha256": "14dd8d19241cfb7ac6ef1fde1313f55d3af66b6534db99b85a3440b77f533e5d",
     "bytes": 10795
   },
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+    "path": "docs/architecture/local-data-model.html",
     "sha256": "8303be650dc47ace50cff8713ba95806a2548848f0eb8e37b2588ce89d27742d",
     "bytes": 890285
   },
@@ -24,15 +24,15 @@
       "execution": "embedded-in-deliver",
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "erd",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/local-data-model.erd.json",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+        "docs/architecture/sources/local-data-model.erd.json",
+        "docs/architecture/local-data-model.html",
         "--quality",
         "standard",
         "--repo-root",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/archify-evidence-repo",
+        ".tmp/archify-evidence-repo",
         "--json"
       ],
       "receipt": {
@@ -59,15 +59,15 @@
       "durationMs": 273,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "erd",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/local-data-model.erd.json",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+        "docs/architecture/sources/local-data-model.erd.json",
+        "docs/architecture/local-data-model.html",
         "--quality",
         "standard",
         "--repo-root",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/archify-evidence-repo",
+        ".tmp/archify-evidence-repo",
         "--json"
       ],
       "receipt": {
@@ -76,8 +76,8 @@
         "ok": true,
         "command": "deliver",
         "type": "erd",
-        "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/local-data-model.erd.json",
-        "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+        "input": "docs/architecture/sources/local-data-model.erd.json",
+        "output": "docs/architecture/local-data-model.html",
         "specification": {
           "sha256": "14dd8d19241cfb7ac6ef1fde1313f55d3af66b6534db99b85a3440b77f533e5d",
           "bytes": 10795
@@ -120,14 +120,14 @@
       "durationMs": 118,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "check",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+        "docs/architecture/local-data-model.html",
         "--require-provenance"
       ],
       "receipt": {
         "ok": true,
-        "file": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+        "file": "docs/architecture/local-data-model.html",
         "artifact": {
           "sha256": "8303be650dc47ace50cff8713ba95806a2548848f0eb8e37b2588ce89d27742d",
           "bytes": 890285
@@ -259,13 +259,13 @@
       "durationMs": 1388,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "browser-check",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+        "docs/architecture/local-data-model.html",
         "--json",
         "--require-provenance",
         "--out-dir",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model"
+        "docs/architecture/evidence/local-data-model"
       ],
       "execution": "in-process",
       "receipt": {
@@ -278,7 +278,7 @@
         "provenance": "current",
         "deliveryReceiptId": "349d8d5b-51b0-4cd7-9ed8-70cfe9e09ec2",
         "artifact": {
-          "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+          "path": "docs/architecture/local-data-model.html",
           "sha256": "8303be650dc47ace50cff8713ba95806a2548848f0eb8e37b2588ce89d27742d",
           "bytes": 890285
         },
@@ -961,7 +961,7 @@
           "contactSheet": null
         },
         "sidecars": {
-          "directory": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model",
+          "directory": "docs/architecture/evidence/local-data-model",
           "receipt": "local-data-model.browser-check.json",
           "files": []
         }
@@ -974,9 +974,9 @@
   },
   "diagnostics": [],
   "evidence": {
-    "receipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model/local-data-model.finalize.json",
-    "summaryReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model/local-data-model.finalize-summary.json",
-    "browserCheckReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model/local-data-model.browser-check.json"
+    "receipt": "docs/architecture/evidence/local-data-model/local-data-model.finalize.json",
+    "summaryReceipt": "docs/architecture/evidence/local-data-model/local-data-model.finalize-summary.json",
+    "browserCheckReceipt": "docs/architecture/evidence/local-data-model/local-data-model.browser-check.json"
   },
   "visualReview": "not-requested",
   "finishedAt": "2026-10-30T04:58:42.815Z",

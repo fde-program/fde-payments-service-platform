@@ -53,7 +53,6 @@ def main() -> None:
         ROOT / "DESIGN.md",
         ROOT / "docs" / "FIRST_DAYS.md",
         ROOT / "docs" / "browser-qa.md",
-        ROOT / "docs" / "curriculum-map.md",
         ROOT / "docs" / "ownership-and-handoff.md",
         ROOT / "docs" / "source-alignment.md",
         ROOT / "docs" / "architecture" / "README.md",

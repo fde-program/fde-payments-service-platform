@@ -4,8 +4,8 @@
   "status": "current",
   "command": "deliver",
   "type": "sequence",
-  "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-sequence.sequence.json",
-  "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+  "input": "docs/architecture/sources/payment-sequence.sequence.json",
+  "output": "docs/architecture/payment-sequence.html",
   "specification": {
     "sha256": "0ba69cd8af7dae9dc55c80d9103001c9759f1750afaee5dd1e35056317e9f0f9",
     "bytes": 7632

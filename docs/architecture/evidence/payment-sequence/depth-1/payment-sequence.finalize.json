@@ -7,12 +7,12 @@
   "quality": "showcase",
   "startedAt": "2026-10-31T16:37:15.061Z",
   "specification": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-sequence.sequence.json",
+    "path": "docs/architecture/sources/payment-sequence.sequence.json",
     "sha256": "0ba69cd8af7dae9dc55c80d9103001c9759f1750afaee5dd1e35056317e9f0f9",
     "bytes": 7632
   },
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+    "path": "docs/architecture/payment-sequence.html",
     "sha256": "91b636df1a552b3844832b4a435d44e8537aa9b4dc55b35015174a092fe1c498",
     "bytes": 851517
   },
@@ -24,15 +24,15 @@
       "execution": "embedded-in-deliver",
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "sequence",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-sequence.sequence.json",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+        "docs/architecture/sources/payment-sequence.sequence.json",
+        "docs/architecture/payment-sequence.html",
         "--quality",
         "showcase",
         "--repo-root",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/archify-evidence-repo",
+        ".tmp/archify-evidence-repo",
         "--json"
       ],
       "receipt": {
@@ -59,15 +59,15 @@
       "durationMs": 337,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "deliver",
         "sequence",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-sequence.sequence.json",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+        "docs/architecture/sources/payment-sequence.sequence.json",
+        "docs/architecture/payment-sequence.html",
         "--quality",
         "showcase",
         "--repo-root",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/archify-evidence-repo",
+        ".tmp/archify-evidence-repo",
         "--json"
       ],
       "receipt": {
@@ -76,8 +76,8 @@
         "ok": true,
         "command": "deliver",
         "type": "sequence",
-        "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-sequence.sequence.json",
-        "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+        "input": "docs/architecture/sources/payment-sequence.sequence.json",
+        "output": "docs/architecture/payment-sequence.html",
         "specification": {
           "sha256": "0ba69cd8af7dae9dc55c80d9103001c9759f1750afaee5dd1e35056317e9f0f9",
           "bytes": 7632
@@ -120,14 +120,14 @@
       "durationMs": 125,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "check",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+        "docs/architecture/payment-sequence.html",
         "--require-provenance"
       ],
       "receipt": {
         "ok": true,
-        "file": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+        "file": "docs/architecture/payment-sequence.html",
         "artifact": {
           "sha256": "91b636df1a552b3844832b4a435d44e8537aa9b4dc55b35015174a092fe1c498",
           "bytes": 851517
@@ -270,13 +270,13 @@
       "durationMs": 1150,
       "command": [
         "/opt/homebrew/Cellar/node/24.2.0/bin/node",
-        "/Users/jestercharles/.agents/skills/archify/bin/archify.mjs",
+        "~/.agents/skills/archify/bin/archify.mjs",
         "browser-check",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+        "docs/architecture/payment-sequence.html",
         "--json",
         "--require-provenance",
         "--out-dir",
-        "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1"
+        "docs/architecture/evidence/payment-sequence/depth-1"
       ],
       "execution": "in-process",
       "receipt": {
@@ -289,7 +289,7 @@
         "provenance": "current",
         "deliveryReceiptId": "64f76e5b-81be-4a3d-bf70-82f70621330b",
         "artifact": {
-          "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-sequence.html",
+          "path": "docs/architecture/payment-sequence.html",
           "sha256": "91b636df1a552b3844832b4a435d44e8537aa9b4dc55b35015174a092fe1c498",
           "bytes": 851517
         },
@@ -299,7 +299,7 @@
         },
         "chrome": {
           "status": "available",
-          "executable": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/.tmp/final-depth-qa/archify-chrome-guard.sh"
+          "executable": ".tmp/final-depth-qa/archify-chrome-guard.sh"
         },
         "diagnostics": [],
         "containment": {
@@ -996,7 +996,7 @@
           "contactSheet": null
         },
         "sidecars": {
-          "directory": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1",
+          "directory": "docs/architecture/evidence/payment-sequence/depth-1",
           "receipt": "payment-sequence.browser-check.json",
           "files": []
         }
@@ -1009,9 +1009,9 @@
   },
   "diagnostics": [],
   "evidence": {
-    "receipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.finalize.json",
-    "summaryReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.finalize-summary.json",
-    "browserCheckReceipt": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.browser-check.json"
+    "receipt": "docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.finalize.json",
+    "summaryReceipt": "docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.finalize-summary.json",
+    "browserCheckReceipt": "docs/architecture/evidence/payment-sequence/depth-1/payment-sequence.browser-check.json"
   },
   "visualReview": "not-requested",
   "finishedAt": "2026-10-31T16:37:16.944Z",

@@ -4,8 +4,8 @@
   "status": "current",
   "command": "deliver",
   "type": "lifecycle",
-  "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/payment-lifecycle.lifecycle.json",
-  "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/payment-lifecycle.html",
+  "input": "docs/architecture/sources/payment-lifecycle.lifecycle.json",
+  "output": "docs/architecture/payment-lifecycle.html",
   "specification": {
     "sha256": "5845839d045d37ad225f69c082758d7512ad5ff1aa7555d4868583618cb8dd3c",
     "bytes": 5826

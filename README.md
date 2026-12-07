@@ -98,7 +98,6 @@ Start with [First days](docs/FIRST_DAYS.md), then use these portable maps:
 - [Service catalog](docs/service-catalog.md)
 - [Failure and idempotency model](docs/failure-model.md)
 - [Request and event contracts](contracts/README.md)
-- [Curriculum and change-request map](docs/curriculum-map.md)
 - [Ownership and handoff](docs/ownership-and-handoff.md)
 - [Solo insurance evidence contract](docs/insurance-handoff.md)
 - [Source alignment](docs/source-alignment.md)

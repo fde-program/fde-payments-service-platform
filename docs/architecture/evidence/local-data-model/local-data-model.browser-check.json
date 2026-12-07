@@ -8,7 +8,7 @@
   "provenance": "current",
   "deliveryReceiptId": "349d8d5b-51b0-4cd7-9ed8-70cfe9e09ec2",
   "artifact": {
-    "path": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/local-data-model.html",
+    "path": "docs/architecture/local-data-model.html",
     "sha256": "8303be650dc47ace50cff8713ba95806a2548848f0eb8e37b2588ce89d27742d",
     "bytes": 890285
   },
@@ -691,7 +691,7 @@
     "contactSheet": null
   },
   "sidecars": {
-    "directory": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/evidence/local-data-model",
+    "directory": "docs/architecture/evidence/local-data-model",
     "receipt": "local-data-model.browser-check.json",
     "files": []
   }

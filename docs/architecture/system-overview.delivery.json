@@ -4,8 +4,8 @@
   "status": "current",
   "command": "deliver",
   "type": "architecture",
-  "input": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/sources/system-overview.architecture.json",
-  "output": "/Users/jestercharles/.treehouse/fde-payments-service-platform-eaf35a/1/fde-payments-service-platform/docs/architecture/system-overview.html",
+  "input": "docs/architecture/sources/system-overview.architecture.json",
+  "output": "docs/architecture/system-overview.html",
   "specification": {
     "sha256": "9c9250fee8c8bf31903af048a81e9d30cee3057a80d7d30fd222ff9bab4fc4f2",
     "bytes": 7986

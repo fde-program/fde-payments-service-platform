@@ -1341,16 +1341,6 @@
       "totalLines": 21,
       "hasStructuralAnalysis": false
     },
-    "docs/curriculum-map.md": {
-      "filePath": "docs/curriculum-map.md",
-      "contentHash": "dafe32ae095e6ac3336561a2d9b2af16e6f99e1c9aca11a61e569c0983dd1d0e",
-      "functions": [],
-      "classes": [],
-      "imports": [],
-      "exports": [],
-      "totalLines": 27,
-      "hasStructuralAnalysis": false
-    },
     "docs/design-direction.md": {
       "filePath": "docs/design-direction.md",
       "contentHash": "c1d232271bd22a85757f3f68497eee905e7bffb79f62e8178117cba41854e33f",
