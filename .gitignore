@@ -23,3 +23,10 @@ apps/web/vite.config.d.ts
 .impeccable/review/
 .impeccable/mocks/
 .archify/**/review-*/
+
+# Secrets: never commit keys. Keep them in .env (ignored above).
+.env.*
+!.env.example
+*.pem
+.aws/
+aws-credentials*
