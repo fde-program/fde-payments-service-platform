@@ -1,0 +1,6 @@
+# Known non-secrets in old commits, skipped by the Secret scan check.
+# Each line is one finding's fingerprint (commit:file:rule:line).
+# Both are made-up test IDs, not keys: an outbox event key and an
+# idempotency key used in tests.
+b9153f96b545c33fe05ae0f44e5ce045fe8dbb8d:tests/test_service_boundaries.py:generic-api-key:122
+a9b87a2ae039003aa36f8cece13d4fd45bd0d464:tests/test_security_and_exceptions.py:generic-api-key:41
